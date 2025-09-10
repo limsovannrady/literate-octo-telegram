@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     """Send a message when the command /start is issued."""
     user_name = update.effective_user.first_name
-    message = f"សួស្តី {user_name}\n\nសូមទាញយកយក Bot នេះទៅក្នុង Group របស់អ្នក ដើម្បីជួយលុប Link URL នៅពេលមាននរណាម្នាក់ផ្ញើចូលគ្រប់"
+    message = f"សួស្តី {user_name}\n\nសូម add Bot នេះទៅក្នុង Group របស់អ្នក"
     
     keyboard = [[InlineKeyboardButton("Add ចូល Group", url=f"https://t.me/{context.bot.username}?startgroup=true")]]
     reply_markup = InlineKeyboardMarkup(keyboard)
